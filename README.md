@@ -10,9 +10,9 @@ A digital circuit designed and simulated in **Proteus 8** that adds two 4-bit bi
 
 **Proteus 8** ile tasarlanıp simüle edilen, iki adet 4 bitlik ikilik sayıyı toplayan bir dijital devre. İki giriş sayısı ve toplam, 7 segment göstergelerde onluk sistemde gösterilir. Aynı anda ham 5 bitlik ikilik toplam da logic probe'larda görünür.
 
-[📄 Schematic / Devre şeması (PDF)](4bit-toplayici-7segment.PDF)
-
 ![Devre Şeması](circuit.png)
+
+[📄 Schematic / Devre şeması (PDF)](4bit-toplayici-7segment.PDF)
 
 ## Contents / İçindekiler
 
