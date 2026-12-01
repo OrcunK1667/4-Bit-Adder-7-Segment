@@ -10,9 +10,7 @@ A digital circuit designed and simulated in **Proteus 8** that adds two 4-bit bi
 
 **Proteus 8** ile tasarlanıp simüle edilen, iki adet 4 bitlik ikilik sayıyı toplayan bir dijital devre. İki giriş sayısı ve toplam, 7 segment göstergelerde onluk sistemde gösterilir. Aynı anda ham 5 bitlik ikilik toplam da logic probe'larda görünür.
 
-[📄 Schematic (PDF)](4bit-toplayici-7segment.PDF)
-
-[📄 Devre şeması (PDF)](4bit-toplayici-7segment.PDF)
+[📄 Schematic / Devre şeması (PDF)](4bit-toplayici-7segment.PDF)
 
 ---
 
@@ -84,6 +82,7 @@ The circuit has three parts: the main adder, the converter for the sum, and two 
 
 Devre üç bölümden oluşur: ana toplayıcı, toplamı çeviren bölüm ve girişleri çeviren iki küçük bölüm.
 
+
 ### 1. Main adder / Ana toplayıcı (U1)
 
 <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
@@ -93,6 +92,7 @@ The two 4-bit inputs A and B go into the **74LS83 (U1)**. Its carry input is tie
 <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 A ve B girişleri **74LS83 (U1)** entegresine girer. Elde girişi (C0) toprağa bağlıdır. Entegre 4 bitlik bir toplam (S4–S1) ve bir elde (C4) üretir. Bunlar birlikte 0–30 arası 5 bitlik ikilik bir sayı oluşturur. Bu beş sinyal logic probe'larda da gösterilir.
+
 
 ### 2. Binary to decimal conversion of the sum / Toplamın ikilikten onluğa çevrilmesi (U2–U5)
 
@@ -116,6 +116,7 @@ The outputs are then wired to the two decoders: **U6** shows the ones digit and 
 
 Sonuçlar iki dekoderin girişine bağlanır: **U6** birler basamağını, **U7** onlar basamağını gösterir.
 
+
 ### 3. Showing inputs A and B in decimal / A ve B girişlerinin onluk gösterimi
 
 <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
@@ -138,6 +139,7 @@ Her 4 bitlik giriş 0 ile 15 arasındadır, bu yüzden iki basamak gerekir. Her 
 |---|---|---|---|---|
 | A | U9, U10, U11 | U8 | U12 | U13 |
 | B | U14, U15, U16 | U17 | U18 | U19 |
+
 
 ### 4. Display drivers / Gösterge sürücüleri
 
