@@ -12,7 +12,7 @@ A digital circuit designed and simulated in **Proteus 8** that adds two 4-bit bi
 
 [📄 Schematic / Devre şeması (PDF)](4bit-toplayici-7segment.PDF)
 
-[circuit.png]
+![Devre Şeması](circuit.png)
 
 ## Contents / İçindekiler
 
