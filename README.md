@@ -2,17 +2,17 @@
 
 # 7 Segment Göstergeli 4 Bit Toplayıcı
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 A digital circuit designed and simulated in **Proteus 8** that adds two 4-bit binary numbers. Both input numbers and the result are shown in decimal on seven-segment displays, and the raw 5-bit binary sum is shown on logic probes at the same time.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 **Proteus 8** ile tasarlanıp simüle edilen, iki adet 4 bitlik ikilik sayıyı toplayan bir dijital devre. İki giriş sayısı ve toplam, 7 segment göstergelerde onluk sistemde gösterilir. Aynı anda ham 5 bitlik ikilik toplam da logic probe'larda görünür.
 
-[📄 Schematic / Devre şeması (PDF)](https://www.google.com/search?q=4bit-toplayici-7segment.PDF)
+[📄 Schematic / Devre şeması (PDF)](4bit-toplayici-7segment.PDF)
 
-
+[circuit.png]
 
 ## Contents / İçindekiler
 
@@ -28,7 +28,7 @@ A digital circuit designed and simulated in **Proteus 8** that adds two 4-bit bi
 
 ## Features / Özellikler
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 - Adds two 4-bit numbers (each 0–15), so the sum is between 0 and 30.
 - Shows input **A** as a two-digit decimal number on two 7-segment displays.
@@ -37,7 +37,7 @@ A digital circuit designed and simulated in **Proteus 8** that adds two 4-bit bi
 - Shows the raw **5-bit binary sum** (C4, S4, S3, S2, S1) on logic probes.
 - Built only with standard TTL logic ICs (74LS series), no microcontroller.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 - İki adet 4 bitlik sayıyı toplar (her biri 0–15), toplam 0 ile 30 arasındadır.
 - **A** girişini iki basamaklı onluk sayı olarak iki adet 7 segment göstergede gösterir.
@@ -59,37 +59,37 @@ A digital circuit designed and simulated in **Proteus 8** that adds two 4-bit bi
 | Logic state switch<br>Logic state anahtarı | 8 | - | Inputs A and B<br>A ve B girişleri |
 | Logic probe | 5 | - | Raw binary sum<br>Ham ikilik toplam |
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 Total ICs and gates in the netlist: **19**.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 Netlist'teki toplam entegre ve kapı sayısı: **19**.
 
 ## How It Works / Çalışma Prensibi
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 The circuit has three parts: the main adder, the converter for the sum, and two small converters for the inputs.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 Devre üç bölümden oluşur: ana toplayıcı, toplamı çeviren bölüm ve girişleri çeviren iki küçük bölüm.
 
 ### 1. Main adder / Ana toplayıcı (U1)
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 The two 4-bit inputs A and B go into the **74LS83 (U1)**. Its carry input is tied to ground. It produces a 4-bit sum (S4–S1) and a carry (C4). Together they form a 5-bit binary number from 0 to 30. These five signals are also shown on the logic probes.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 A ve B girişleri **74LS83 (U1)** entegresine girer. Elde girişi (C0) toprağa bağlıdır. Entegre 4 bitlik bir toplam (S4–S1) ve bir elde (C4) üretir. Bunlar birlikte 0–30 arası 5 bitlik ikilik bir sayı oluşturur. Bu beş sinyal logic probe'larda da gösterilir.
 
 ### 2. Binary to decimal conversion of the sum / Toplamın ikilikten onluğa çevrilmesi (U2–U5)
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 The 5-bit sum is converted to two BCD digits (tens and ones) using the **add-3 (shift-and-add-3, also called double dabble)** method. It works in two stages:
 
@@ -99,7 +99,7 @@ The 5-bit sum is converted to two BCD digits (tens and ones) using the **add-3 (
 
 The outputs are then wired to the two decoders: **U6** shows the ones digit and **U7** shows the tens digit.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 5 bitlik toplam, **+3 ekleyerek kaydırma (add-3, double dabble)** yöntemiyle iki BCD basamağına (onlar ve birler) çevrilir. İki aşamada çalışır:
 
@@ -111,7 +111,7 @@ Sonuçlar iki dekoderin girişine bağlanır: **U6** birler basamağını, **U7*
 
 ### 3. Showing inputs A and B in decimal / A ve B girişlerinin onluk gösterimi
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 Each 4-bit input is between 0 and 15, so it needs two digits. For each input there is a small circuit:
 
@@ -119,7 +119,7 @@ Each 4-bit input is between 0 and 15, so it needs two digits. For each input the
 - If it is greater than 9, a **74LS83** adds **6 (0110)** to the input. This gives the correct BCD ones digit.
 - The same detection signal is used directly as the **tens digit** (0 or 1).
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 Her 4 bitlik giriş 0 ile 15 arasındadır, bu yüzden iki basamak gerekir. Her giriş için küçük bir devre vardır:
 
@@ -134,11 +134,11 @@ Her 4 bitlik giriş 0 ile 15 arasındadır, bu yüzden iki basamak gerekir. Her 
 
 ### 4. Display drivers / Gösterge sürücüleri
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 All displays are driven by **74LS47** BCD to seven-segment decoders. Unused inputs (lamp test, ripple blanking) are tied to VCC, and unused data inputs of the tens digits are tied to ground.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 Tüm göstergeler **74LS47** BCD - 7 segment dekoderleriyle sürülür. Kullanılmayan girişler (lamp test, ripple blanking) VCC'ye, onlar basamaklarının kullanılmayan veri girişleri ise toprağa bağlıdır.
 
@@ -153,11 +153,11 @@ Tüm göstergeler **74LS47** BCD - 7 segment dekoderleriyle sürülür. Kullanı
 | 13 | 11 | 24 | 13 | 11 | 24 | 11000 |
 | 15 | 15 | 30 | 15 | 15 | 30 | 11110 |
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 These are the expected values for the logic above. Try them in the simulation to check the circuit.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 Bunlar yukarıdaki mantığa göre beklenen değerlerdir. Devreyi kontrol etmek için simülasyonda deneyebilirsiniz.
 
@@ -173,7 +173,7 @@ Bunlar yukarıdaki mantığa göre beklenen değerlerdir. Devreyi kontrol etmek 
 └── 4bit-toplayici-7segment.PDF
 ```
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 - `README.md`: Project documentation.
 - `LICENSE`: MIT License.
@@ -182,7 +182,7 @@ Bunlar yukarıdaki mantığa göre beklenen değerlerdir. Devreyi kontrol etmek 
 - `4bit-toplayici-7segment.TXT`: Parts list and wiring (Proteus Netlist Compiler output).
 - `4bit-toplayici-7segment.PDF`: Full schematic (vector).
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 - `README.md`: Proje dokümantasyonu.
 - `LICENSE`: MIT Lisansı.
@@ -193,14 +193,14 @@ Bunlar yukarıdaki mantığa göre beklenen değerlerdir. Devreyi kontrol etmek 
 
 ## How To Run / Nasıl Çalıştırılır
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 1. Open `4bit-toplayici-7segment.pdsprj` in **Proteus 8** (saved with Proteus 8.16, older versions may not open it).
 2. Press the **Play** button at the bottom left to start the simulation.
 3. Click the logic state switches to set the 4-bit numbers A and B.
 4. Read the decimal values on the seven-segment displays and the binary sum on the logic probes.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 1. `4bit-toplayici-7segment.pdsprj` dosyasını **Proteus 8** ile açın (Proteus 8.16 ile kaydedildi, eski sürümlerde açılmayabilir).
 2. Sol alttaki **Play** düğmesine basarak simülasyonu başlatın.
@@ -209,32 +209,32 @@ Bunlar yukarıdaki mantığa göre beklenen değerlerdir. Devreyi kontrol etmek 
 
 ## Netlist
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 `4bit-toplayici-7segment.TXT` was generated by the Proteus Netlist Compiler (`Tools → Netlist Compiler`, SDF format). It lists every part and every connection of the circuit as plain text, so the wiring can be checked without opening Proteus. Note that switches, probes and displays are not listed in it.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 `4bit-toplayici-7segment.TXT` dosyası Proteus Netlist Compiler ile (`Tools → Netlist Compiler`, SDF formatı) oluşturuldu. Devredeki tüm parçaları ve bağlantıları düz metin olarak listeler, böylece Proteus'u açmadan da bağlantılar incelenebilir. Anahtarlar, probe'lar ve göstergeler listede yer almaz.
 
 ## Notes / Notlar
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
 - The 74LS47 outputs are active-low, so it is meant to drive common-anode displays (check the display type used in the project).
 - Inputs are limited to 0-15 (4 bits); the correction logic is designed for this range.
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
 - 74LS47 çıkışları aktif-düştüktür, bu yüzden ortak anotlu göstergeleri sürmek için tasarlanmıştır (projede kullandığınız gösterge tipini kontrol edin).
 - Girişler 0-15 (4 bit) ile sınırlıdır; düzeltme mantığı bu aralık için tasarlanmıştır.
 
 ## License / Lisans
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png&quot; width=&quot;18&quot; alt=&quot;EN&quot;&gt; **EN**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png" width="18" alt="EN"> **EN**
 
-This project is licensed under the [MIT License](https://www.google.com/search?q=LICENSE).
+This project is licensed under the [MIT License](LICENSE).
 
-&lt;img src=&quot;https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png&quot; width=&quot;18&quot; alt=&quot;TR&quot;&gt; **TR**
+<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f9-1f1f7.png" width="18" alt="TR"> **TR**
 
-Bu proje [MIT Lisansı](https://www.google.com/search?q=LICENSE) ile lisanslanmıştır.
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
